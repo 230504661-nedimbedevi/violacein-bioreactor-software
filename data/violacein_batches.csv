@@ -1,0 +1,5 @@
+batch_id,stage,configuration,volume_L,mode,duration_h,glucose_consumed_gL,max_biomass_gL,crude_titer_gL,productivity_mg_L_h,selectivity_pct
+1,Stage A-1,BL21(DE3) + basal vioABCDE,1.2,fed-batch,36,38.4,11.8,1.18,32.8,81.2
+2,Stage A-2,BL21(DE3) + iML1515 Trp+ construct,1.2,fed-batch,36,46.2,13.1,1.48,41.1,84.5
+3,Stage B-Opt1,BL21(DE3) RedLibs-RBS #14 (VioE balanced),1.2,fed-batch,36,54.0,13.6,1.86,51.7,89.4
+4,Stage B-Flask,BL21(DE3) RedLibs-RBS #14,0.25,shake-flask,36,49.5,12.2,1.64,45.6,87.8
